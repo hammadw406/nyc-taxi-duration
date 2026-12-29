@@ -1,0 +1,8 @@
+.venv/
+data/
+.ipynb_checkpoints/
+__pycache__/
+outputs/debug/
+outputs/full/xgboost.json
+VIVA_NOTES.md
+outputs/full/taxinet.pt

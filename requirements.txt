@@ -1,0 +1,13 @@
+# Install PyTorch first, with CUDA for GPU training:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+polars
+pyarrow
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+jupyterlab
+nbconvert
+ipykernel
+psutil
