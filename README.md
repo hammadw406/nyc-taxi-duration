@@ -25,6 +25,7 @@ See [REPORT.md](REPORT.md) for the discussion.
 | Path | Content |
 |---|---|
 | `taxi_duration.ipynb` | The complete notebook, with outputs from the full run |
+| `OEL-II-Report(F25607151).docx` / `.pdf` | Full lab report |
 | `REPORT.md` | Short report |
 | `outputs/full/` | Metrics tables from the full run |
 | `outputs/full/plots/` | All plots |
